@@ -1720,6 +1720,7 @@
 - [Curtis Robert Oliver](https://github.com/CurtisRobertOliver)
 - [Shaashvat](https://github.com/shash18-alt)
 - [Ayisha siddiqa A](https://github.com/ayishasiddiqa26)
+[Astrofer](https://github.com/ASTROFER)
 - [roshninelson](https://github.com/roshninelson)
 - [Rudrakash Kurude](https://github.com/Kurude)
 - [Pawar Chetan](https://github.com/novachetan)
